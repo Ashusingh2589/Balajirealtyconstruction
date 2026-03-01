@@ -1,0 +1,1088 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Balaji Realty Construction | Building Dreams, Delivering Excellence</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --saffron: #FF9933;
+  --saffron-dark: #CC7A00;
+  --saffron-light: #FFB347;
+  --green: #138808;
+  --green-dark: #0E6606;
+  --green-light: #1AAB0A;
+  --white: #FFFFFF;
+  --off-white: #F8F7F4;
+  --light-grey: #F2F2F0;
+  --mid-grey: #CCCCCC;
+  --text-dark: #1A1A1A;
+  --text-mid: #444444;
+  --text-light: #777777;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  color: var(--text-dark);
+  background: var(--white);
+  overflow-x: hidden;
+}
+
+/* ── NAVBAR ── */
+nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0 5%;
+  height: 72px;
+  background: rgba(255,255,255,0.97);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(204,204,204,0.4);
+  box-shadow: 0 2px 24px rgba(0,0,0,0.06);
+  transition: all 0.3s;
+}
+
+.nav-brand {
+  display: flex; align-items: center; gap: 12px; text-decoration: none;
+}
+
+.nav-logo {
+  width: 40px; height: 40px;
+  background: linear-gradient(135deg, var(--saffron), var(--saffron-dark));
+  border-radius: 6px;
+  display: flex; align-items: center; justify-content: center;
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 700; font-size: 20px; color: white;
+}
+
+.nav-title {
+  display: flex; flex-direction: column;
+}
+
+.nav-title span:first-child {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 700; font-size: 16px;
+  color: var(--text-dark); line-height: 1;
+}
+
+.nav-title span:last-child {
+  font-size: 10px; color: var(--green); font-weight: 500;
+  letter-spacing: 1.5px; text-transform: uppercase;
+}
+
+.nav-links {
+  display: flex; align-items: center; gap: 32px; list-style: none;
+}
+
+.nav-links a {
+  text-decoration: none; font-size: 13.5px; font-weight: 500;
+  color: var(--text-mid); letter-spacing: 0.3px;
+  transition: color 0.2s;
+  position: relative;
+}
+
+.nav-links a::after {
+  content: ''; position: absolute; bottom: -4px; left: 0;
+  width: 0; height: 2px;
+  background: var(--saffron);
+  transition: width 0.3s;
+}
+
+.nav-links a:hover { color: var(--saffron-dark); }
+.nav-links a:hover::after { width: 100%; }
+
+.nav-cta {
+  background: var(--green) !important;
+  color: white !important;
+  padding: 9px 22px;
+  border-radius: 4px;
+  font-weight: 600 !important;
+}
+
+.nav-cta::after { display: none !important; }
+.nav-cta:hover { background: var(--green-dark) !important; }
+
+.hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; }
+.hamburger span { width: 24px; height: 2px; background: var(--text-dark); transition: 0.3s; }
+
+/* ── HERO ── */
+#home {
+  min-height: 100vh;
+  background: linear-gradient(160deg, #1a1a1a 0%, #2d2d2d 50%, #1a1a1a 100%);
+  display: flex; align-items: center;
+  position: relative; overflow: hidden;
+  padding-top: 72px;
+}
+
+.hero-pattern {
+  position: absolute; inset: 0;
+  background-image:
+    repeating-linear-gradient(45deg, transparent, transparent 40px, rgba(255,153,51,0.03) 40px, rgba(255,153,51,0.03) 41px),
+    repeating-linear-gradient(-45deg, transparent, transparent 40px, rgba(19,136,8,0.03) 40px, rgba(19,136,8,0.03) 41px);
+}
+
+.hero-saffron-glow {
+  position: absolute; top: -100px; right: -100px;
+  width: 500px; height: 500px;
+  background: radial-gradient(circle, rgba(255,153,51,0.15) 0%, transparent 70%);
+}
+
+.hero-green-glow {
+  position: absolute; bottom: -100px; left: -100px;
+  width: 400px; height: 400px;
+  background: radial-gradient(circle, rgba(19,136,8,0.12) 0%, transparent 70%);
+}
+
+.hero-content {
+  position: relative; z-index: 2;
+  max-width: 1200px; margin: 0 auto;
+  padding: 80px 5%;
+  display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center;
+}
+
+.hero-left { animation: slideInLeft 1s ease forwards; }
+
+@keyframes slideInLeft {
+  from { opacity: 0; transform: translateX(-40px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+.hero-badge {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: rgba(255,153,51,0.15);
+  border: 1px solid rgba(255,153,51,0.3);
+  padding: 6px 16px; border-radius: 20px;
+  margin-bottom: 24px;
+}
+
+.hero-badge span {
+  font-size: 11px; letter-spacing: 2px;
+  text-transform: uppercase; color: var(--saffron-light); font-weight: 500;
+}
+
+.hero-badge::before {
+  content: ''; width: 6px; height: 6px;
+  background: var(--saffron); border-radius: 50%;
+}
+
+.hero-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(40px, 5vw, 64px);
+  font-weight: 700; line-height: 1.1;
+  color: white; margin-bottom: 20px;
+}
+
+.hero-title span { color: var(--saffron); }
+
+.hero-subtitle {
+  font-size: 15px; color: rgba(255,255,255,0.65);
+  line-height: 1.8; margin-bottom: 36px; max-width: 480px;
+}
+
+.hero-btns { display: flex; gap: 16px; flex-wrap: wrap; }
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--saffron), var(--saffron-dark));
+  color: white; padding: 14px 32px;
+  border-radius: 4px; text-decoration: none;
+  font-weight: 600; font-size: 14px; letter-spacing: 0.3px;
+  transition: transform 0.2s, box-shadow 0.2s;
+  box-shadow: 0 4px 20px rgba(255,153,51,0.3);
+}
+
+.btn-primary:hover { transform: translateY(-2px); box-shadow: 0 8px 30px rgba(255,153,51,0.4); }
+
+.btn-secondary {
+  border: 1px solid rgba(255,255,255,0.3);
+  color: white; padding: 14px 32px;
+  border-radius: 4px; text-decoration: none;
+  font-weight: 500; font-size: 14px;
+  transition: all 0.2s; backdrop-filter: blur(4px);
+}
+
+.btn-secondary:hover { background: rgba(255,255,255,0.1); border-color: rgba(255,255,255,0.5); }
+
+.hero-stats {
+  display: flex; gap: 32px; margin-top: 48px;
+  padding-top: 36px; border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+.stat { display: flex; flex-direction: column; }
+.stat-num {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 36px; font-weight: 700; color: var(--saffron); line-height: 1;
+}
+.stat-label { font-size: 11px; color: rgba(255,255,255,0.5); margin-top: 4px; letter-spacing: 0.5px; }
+
+.hero-right {
+  animation: slideInRight 1s ease 0.3s both;
+}
+
+@keyframes slideInRight {
+  from { opacity: 0; transform: translateX(40px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+.hero-card-stack {
+  position: relative;
+}
+
+.hero-card {
+  background: rgba(255,255,255,0.07);
+  border: 1px solid rgba(255,255,255,0.12);
+  backdrop-filter: blur(20px);
+  border-radius: 12px; padding: 28px;
+}
+
+.hero-card-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 20px; color: white; margin-bottom: 20px; font-weight: 600;
+}
+
+.hero-service-pills {
+  display: flex; flex-wrap: wrap; gap: 8px;
+}
+
+.pill {
+  background: rgba(255,153,51,0.12);
+  border: 1px solid rgba(255,153,51,0.2);
+  color: var(--saffron-light); font-size: 11.5px;
+  padding: 6px 14px; border-radius: 20px; font-weight: 500;
+}
+
+.pill.green {
+  background: rgba(19,136,8,0.12);
+  border-color: rgba(19,136,8,0.25);
+  color: #4CD44C;
+}
+
+.hero-contact-bar {
+  margin-top: 20px; padding: 16px 20px;
+  background: rgba(255,255,255,0.05);
+  border-radius: 8px;
+  display: flex; justify-content: space-between; align-items: center;
+  flex-wrap: wrap; gap: 12px;
+}
+
+.hero-contact-item {
+  display: flex; flex-direction: column;
+}
+
+.hero-contact-item span:first-child {
+  font-size: 9px; letter-spacing: 2px; color: var(--saffron); text-transform: uppercase; font-weight: 600;
+}
+
+.hero-contact-item span:last-child { font-size: 13px; color: rgba(255,255,255,0.85); margin-top: 2px; }
+
+/* ── SECTION COMMON ── */
+section { padding: 90px 5%; }
+.section-inner { max-width: 1200px; margin: 0 auto; }
+
+.section-tag {
+  display: inline-flex; align-items: center; gap: 8px;
+  font-size: 11px; letter-spacing: 2.5px; text-transform: uppercase;
+  font-weight: 600; color: var(--saffron-dark); margin-bottom: 16px;
+}
+
+.section-tag::before {
+  content: ''; width: 24px; height: 2px; background: var(--saffron);
+}
+
+.section-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(30px, 4vw, 48px); font-weight: 700;
+  line-height: 1.15; color: var(--text-dark);
+  margin-bottom: 16px;
+}
+
+.section-title span { color: var(--green); }
+
+.section-desc {
+  font-size: 15px; color: var(--text-light); line-height: 1.8;
+  max-width: 600px;
+}
+
+/* ── ABOUT ── */
+#about { background: var(--off-white); }
+
+.about-grid {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 70px; align-items: center;
+}
+
+.about-visual {
+  position: relative;
+}
+
+.about-img-main {
+  width: 100%; border-radius: 8px; overflow: hidden;
+  background: linear-gradient(135deg, #e8e2d8 0%, #d4c9b5 100%);
+  height: 420px; display: flex; align-items: center; justify-content: center;
+  position: relative;
+}
+
+.about-img-main::before {
+  content: '';
+  position: absolute; inset: 0;
+  background:
+    linear-gradient(135deg, rgba(255,153,51,0.1) 0%, transparent 50%),
+    linear-gradient(315deg, rgba(19,136,8,0.08) 0%, transparent 50%);
+}
+
+.building-icon {
+  font-size: 80px; opacity: 0.3;
+}
+
+.about-badge-float {
+  position: absolute; bottom: -20px; right: -20px;
+  background: white;
+  border-radius: 10px; padding: 20px 24px;
+  box-shadow: 0 12px 40px rgba(0,0,0,0.12);
+  border-left: 4px solid var(--saffron);
+}
+
+.about-badge-float .num {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 36px; font-weight: 700; color: var(--saffron-dark); line-height: 1;
+}
+
+.about-badge-float .lbl { font-size: 12px; color: var(--text-light); margin-top: 4px; }
+
+.about-content { padding-right: 20px; }
+
+.about-text { font-size: 15px; color: var(--text-mid); line-height: 1.9; margin: 24px 0; }
+
+.about-highlights {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 32px;
+}
+
+.highlight-item {
+  display: flex; gap: 12px; align-items: flex-start;
+  padding: 14px; background: white; border-radius: 8px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.05);
+  border-top: 3px solid transparent;
+  transition: border-color 0.2s;
+}
+
+.highlight-item:hover { border-color: var(--saffron); }
+
+.highlight-icon {
+  width: 36px; height: 36px; border-radius: 6px; flex-shrink: 0;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 18px;
+}
+
+.highlight-icon.saffron { background: rgba(255,153,51,0.12); }
+.highlight-icon.green { background: rgba(19,136,8,0.1); }
+
+.highlight-item h4 { font-size: 13px; font-weight: 600; color: var(--text-dark); margin-bottom: 2px; }
+.highlight-item p { font-size: 11.5px; color: var(--text-light); line-height: 1.5; }
+
+/* ── SERVICES ── */
+#services { background: white; }
+
+.services-header {
+  display: flex; justify-content: space-between; align-items: flex-end;
+  margin-bottom: 52px; flex-wrap: wrap; gap: 20px;
+}
+
+.services-grid {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px;
+}
+
+.service-card {
+  background: var(--off-white);
+  border-radius: 10px; padding: 32px 28px;
+  border: 1px solid transparent;
+  transition: all 0.3s;
+  position: relative; overflow: hidden;
+}
+
+.service-card::before {
+  content: ''; position: absolute;
+  top: 0; left: 0; right: 0; height: 3px;
+  background: linear-gradient(90deg, var(--saffron), var(--green));
+  transform: scaleX(0); transform-origin: left;
+  transition: transform 0.3s;
+}
+
+.service-card:hover {
+  border-color: rgba(255,153,51,0.2);
+  box-shadow: 0 12px 40px rgba(0,0,0,0.08);
+  transform: translateY(-4px);
+}
+
+.service-card:hover::before { transform: scaleX(1); }
+
+.service-icon {
+  width: 52px; height: 52px; border-radius: 10px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 24px; margin-bottom: 20px;
+  background: linear-gradient(135deg, rgba(255,153,51,0.15), rgba(255,153,51,0.05));
+}
+
+.service-card:nth-child(even) .service-icon {
+  background: linear-gradient(135deg, rgba(19,136,8,0.12), rgba(19,136,8,0.04));
+}
+
+.service-card h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 20px; font-weight: 700; color: var(--text-dark); margin-bottom: 10px;
+}
+
+.service-card p { font-size: 13.5px; color: var(--text-light); line-height: 1.7; }
+
+/* ── PROJECTS ── */
+#projects { background: var(--off-white); }
+
+.projects-header { margin-bottom: 48px; }
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: auto auto;
+  gap: 20px;
+}
+
+.project-card {
+  border-radius: 10px; overflow: hidden;
+  position: relative; cursor: pointer;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.project-card:hover { transform: translateY(-6px); box-shadow: 0 16px 48px rgba(0,0,0,0.14); }
+.project-card.featured { grid-column: span 2; }
+
+.project-img {
+  width: 100%; height: 240px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 48px; position: relative;
+}
+
+.project-card.featured .project-img { height: 320px; }
+
+.project-img-1 { background: linear-gradient(135deg, #c8d8c0, #a8c098); }
+.project-img-2 { background: linear-gradient(135deg, #d8c8a0, #c0a870); }
+.project-img-3 { background: linear-gradient(135deg, #c0c8d8, #98a8c0); }
+.project-img-4 { background: linear-gradient(135deg, #d8c0b8, #c09088); }
+.project-img-5 { background: linear-gradient(135deg, #c8d0c0, #a8b898); }
+
+.project-overlay {
+  position: absolute; inset: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.75) 0%, transparent 60%);
+  padding: 24px;
+  display: flex; flex-direction: column; justify-content: flex-end;
+}
+
+.project-tag {
+  display: inline-block; padding: 4px 12px;
+  border-radius: 20px; font-size: 10px; font-weight: 600;
+  letter-spacing: 1px; text-transform: uppercase;
+  background: rgba(255,153,51,0.85); color: white;
+  margin-bottom: 8px; align-self: flex-start;
+}
+
+.project-overlay h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 22px; font-weight: 700; color: white; line-height: 1.2;
+}
+
+.project-overlay p { font-size: 12px; color: rgba(255,255,255,0.7); margin-top: 4px; }
+
+/* ── CONTACT ── */
+#contact { background: white; }
+
+.contact-grid {
+  display: grid; grid-template-columns: 1fr 1.4fr; gap: 60px; align-items: start;
+}
+
+.contact-info { }
+
+.contact-info-items { margin-top: 32px; display: flex; flex-direction: column; gap: 24px; }
+
+.contact-info-item {
+  display: flex; gap: 16px; align-items: flex-start;
+}
+
+.contact-info-icon {
+  width: 44px; height: 44px; border-radius: 8px; flex-shrink: 0;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 20px; background: var(--light-grey);
+}
+
+.contact-info-text h4 { font-size: 13px; font-weight: 600; color: var(--text-dark); margin-bottom: 4px; }
+.contact-info-text p, .contact-info-text a {
+  font-size: 14px; color: var(--text-mid); text-decoration: none; line-height: 1.6;
+}
+.contact-info-text a:hover { color: var(--saffron-dark); }
+
+.contact-form-wrapper {
+  background: var(--off-white);
+  border-radius: 12px; padding: 40px;
+  border: 1px solid var(--mid-grey);
+}
+
+.contact-form-wrapper h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 26px; font-weight: 700; color: var(--text-dark); margin-bottom: 28px;
+}
+
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+
+.form-group { margin-bottom: 18px; }
+
+.form-group label {
+  display: block; font-size: 12px; font-weight: 600;
+  color: var(--text-mid); letter-spacing: 0.5px;
+  margin-bottom: 7px; text-transform: uppercase;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%; padding: 12px 16px;
+  border: 1px solid var(--mid-grey);
+  border-radius: 6px; font-size: 14px;
+  font-family: 'DM Sans', sans-serif;
+  color: var(--text-dark); background: white;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  outline: none;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: var(--saffron);
+  box-shadow: 0 0 0 3px rgba(255,153,51,0.1);
+}
+
+.form-group textarea { resize: vertical; min-height: 110px; }
+
+.btn-submit {
+  width: 100%; padding: 15px;
+  background: linear-gradient(135deg, var(--green), var(--green-dark));
+  color: white; border: none; border-radius: 6px;
+  font-size: 14px; font-weight: 600; letter-spacing: 0.5px;
+  cursor: pointer; font-family: 'DM Sans', sans-serif;
+  transition: all 0.2s;
+  box-shadow: 0 4px 16px rgba(19,136,8,0.25);
+}
+
+.btn-submit:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(19,136,8,0.35); }
+
+.form-success {
+  display: none; text-align: center; padding: 20px;
+  color: var(--green-dark); font-weight: 500; font-size: 15px;
+}
+
+/* ── FOOTER ── */
+footer {
+  background: #111;
+  color: rgba(255,255,255,0.6);
+  padding: 60px 5% 30px;
+}
+
+.footer-inner { max-width: 1200px; margin: 0 auto; }
+
+.footer-top {
+  display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 40px;
+  padding-bottom: 40px; border-bottom: 1px solid rgba(255,255,255,0.1);
+  margin-bottom: 30px;
+}
+
+.footer-brand .nav-logo { margin-bottom: 16px; }
+
+.footer-brand p { font-size: 13.5px; line-height: 1.8; max-width: 280px; margin-top: 12px; }
+
+.footer-col h4 {
+  font-size: 13px; font-weight: 600; color: white;
+  margin-bottom: 16px; text-transform: uppercase; letter-spacing: 1px;
+}
+
+.footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+.footer-col ul a { color: rgba(255,255,255,0.55); text-decoration: none; font-size: 13px; transition: color 0.2s; }
+.footer-col ul a:hover { color: var(--saffron); }
+
+.footer-bottom {
+  display: flex; justify-content: space-between; align-items: center;
+  flex-wrap: wrap; gap: 12px;
+}
+
+.footer-bottom p { font-size: 12.5px; }
+.footer-bottom span { color: var(--saffron); }
+
+.tricolor-bar {
+  height: 4px;
+  background: linear-gradient(90deg, var(--saffron) 33%, white 33%, white 66%, var(--green) 66%);
+  margin-bottom: 0;
+}
+
+/* ── SCROLL ANIMATIONS ── */
+.reveal {
+  opacity: 0; transform: translateY(30px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.reveal.visible { opacity: 1; transform: translateY(0); }
+
+/* ── RESPONSIVE ── */
+@media (max-width: 900px) {
+  .hero-content { grid-template-columns: 1fr; }
+  .hero-right { display: none; }
+  .about-grid { grid-template-columns: 1fr; }
+  .services-grid { grid-template-columns: 1fr 1fr; }
+  .projects-grid { grid-template-columns: 1fr 1fr; }
+  .project-card.featured { grid-column: span 2; }
+  .contact-grid { grid-template-columns: 1fr; }
+  .footer-top { grid-template-columns: 1fr 1fr; }
+  .nav-links { display: none; }
+  .hamburger { display: flex; }
+}
+
+@media (max-width: 600px) {
+  .services-grid, .projects-grid { grid-template-columns: 1fr; }
+  .project-card.featured { grid-column: span 1; }
+  .form-row { grid-template-columns: 1fr; }
+  .hero-stats { gap: 20px; }
+  .about-highlights { grid-template-columns: 1fr; }
+  .footer-top { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+
+<!-- TRICOLOR TOP -->
+<div class="tricolor-bar"></div>
+
+<!-- NAVBAR -->
+<nav>
+  <a href="#home" class="nav-brand">
+    <div class="nav-logo">B</div>
+    <div class="nav-title">
+      <span>Balaji Realty Construction</span>
+      <span>Est. Dhanbad, Jharkhand</span>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact" class="nav-cta">Contact Us</a></li>
+  </ul>
+  <div class="hamburger" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="home">
+  <div class="hero-pattern"></div>
+  <div class="hero-saffron-glow"></div>
+  <div class="hero-green-glow"></div>
+  <div class="hero-content">
+    <div class="hero-left">
+      <div class="hero-badge"><span>Trusted Since Inception</span></div>
+      <h1 class="hero-title">
+        Building Dreams,<br>
+        <span>Delivering</span><br>
+        Excellence
+      </h1>
+      <p class="hero-subtitle">
+        Balaji Realty Construction is a premier construction and real estate firm based in Dhanbad, Jharkhand — offering end-to-end solutions from civil engineering to cold storage development.
+      </p>
+      <div class="hero-btns">
+        <a href="#contact" class="btn-primary">Get Free Consultation</a>
+        <a href="#services" class="btn-secondary">Our Services</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num">9+</span>
+          <span class="stat-label">Service Verticals</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">100%</span>
+          <span class="stat-label">Client Commitment</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">PAN</span>
+          <span class="stat-label">India Operations</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="hero-card">
+        <div class="hero-card-title">What We Offer</div>
+        <div class="hero-service-pills">
+          <span class="pill">Real Estate</span>
+          <span class="pill green">Civil Engineering</span>
+          <span class="pill">Architecture</span>
+          <span class="pill green">Interior Works</span>
+          <span class="pill">Road & Railways</span>
+          <span class="pill green">Cold Storage</span>
+          <span class="pill">Warehousing</span>
+          <span class="pill green">Construction</span>
+          <span class="pill">Site Demolition</span>
+          <span class="pill green">Materials Trading</span>
+        </div>
+        <div class="hero-contact-bar">
+          <div class="hero-contact-item">
+            <span>Phone</span>
+            <span>+91 99581 10341</span>
+          </div>
+          <div class="hero-contact-item">
+            <span>Location</span>
+            <span>Dhanbad, Jharkhand</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="section-inner">
+    <div class="about-grid">
+      <div class="about-visual reveal">
+        <div class="about-img-main">
+          <span class="building-icon">🏗️</span>
+        </div>
+        <div class="about-badge-float">
+          <div class="num">9+</div>
+          <div class="lbl">Core Service Areas</div>
+        </div>
+      </div>
+      <div class="about-content reveal">
+        <div class="section-tag">About Us</div>
+        <h2 class="section-title">Your Trusted Partner in <span>Construction & Realty</span></h2>
+        <p class="about-text">
+          Balaji Realty Construction is a multi-disciplinary firm headquartered in Chirkunda, Dhanbad, Jharkhand. We combine deep local expertise with modern engineering practices to deliver construction and real estate solutions of the highest standard.
+        </p>
+        <p class="about-text" style="margin-top: -8px;">
+          From architectural planning to specialized interior works, from road construction to cold storage development — we are a one-stop solution for all your infrastructure needs across India.
+        </p>
+        <div class="about-highlights">
+          <div class="highlight-item">
+            <div class="highlight-icon saffron">🏛️</div>
+            <div>
+              <h4>Architectural Excellence</h4>
+              <p>Innovative design with precision engineering</p>
+            </div>
+          </div>
+          <div class="highlight-item">
+            <div class="highlight-icon green">🌿</div>
+            <div>
+              <h4>Sustainable Builds</h4>
+              <p>Eco-conscious construction practices</p>
+            </div>
+          </div>
+          <div class="highlight-item">
+            <div class="highlight-icon saffron">🤝</div>
+            <div>
+              <h4>Client First</h4>
+              <p>Transparent, timely & committed delivery</p>
+            </div>
+          </div>
+          <div class="highlight-item">
+            <div class="highlight-icon green">🔧</div>
+            <div>
+              <h4>End-to-End Service</h4>
+              <p>From planning to handover & maintenance</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="section-inner">
+    <div class="services-header">
+      <div>
+        <div class="section-tag">What We Do</div>
+        <h2 class="section-title">Our Core <span>Services</span></h2>
+      </div>
+      <p class="section-desc">Comprehensive construction and real estate solutions delivered with integrity and precision.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card reveal">
+        <div class="service-icon">🏘️</div>
+        <h3>Real Estate Activities</h3>
+        <p>Buying, selling, leasing and management of residential and commercial properties across Jharkhand and beyond.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">📐</div>
+        <h3>Architectural & Engineering Works</h3>
+        <p>Full-spectrum architectural design, structural engineering, and project management for all scale projects.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">🎨</div>
+        <h3>Interior & Exterior Works</h3>
+        <p>Specialized interior design, fit-outs, exterior finishing and façade treatments for residential and commercial spaces.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">⚙️</div>
+        <h3>Civil Engineering Activities</h3>
+        <p>Comprehensive civil engineering works including foundations, structural works, drainage, and site development.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">🏗️</div>
+        <h3>Building Construction & Maintenance</h3>
+        <p>New construction, renovation, and ongoing maintenance of residential, commercial, and industrial buildings.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">🛣️</div>
+        <h3>Road & Railways Construction</h3>
+        <p>Design and construction of roads, highways, railway infrastructure and related maintenance services.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">🧱</div>
+        <h3>Site Demolition & Preparation</h3>
+        <p>Professional site clearing, demolition, excavation and ground preparation for new construction projects.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">📦</div>
+        <h3>Materials & Equipment Trading</h3>
+        <p>Wholesale and retail supply of all types of building materials and construction equipment at competitive prices.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">❄️</div>
+        <h3>Cold Storage & Warehousing</h3>
+        <p>Development and maintenance of cold storage facilities, warehouses and logistics infrastructure across India.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="section-inner">
+    <div class="projects-header reveal">
+      <div class="section-tag">Our Work</div>
+      <h2 class="section-title">Featured <span>Projects</span></h2>
+      <p class="section-desc" style="margin-top:8px;">A glimpse of the quality and diversity of our project portfolio.</p>
+    </div>
+    <div class="projects-grid">
+      <div class="project-card featured reveal">
+        <div class="project-img project-img-1">🏢</div>
+        <div class="project-overlay">
+          <span class="project-tag">Commercial</span>
+          <h3>Commercial Complex, Dhanbad</h3>
+          <p>Multi-storey commercial development with modern amenities</p>
+        </div>
+      </div>
+      <div class="project-card reveal">
+        <div class="project-img project-img-2">🏠</div>
+        <div class="project-overlay">
+          <span class="project-tag">Residential</span>
+          <h3>Residential Township</h3>
+          <p>Premium housing project, Jharkhand</p>
+        </div>
+      </div>
+      <div class="project-card reveal">
+        <div class="project-img project-img-3">🛣️</div>
+        <div class="project-overlay">
+          <span class="project-tag">Infrastructure</span>
+          <h3>Road Development</h3>
+          <p>State highway construction & maintenance</p>
+        </div>
+      </div>
+      <div class="project-card reveal">
+        <div class="project-img project-img-4">❄️</div>
+        <div class="project-overlay">
+          <span class="project-tag">Cold Storage</span>
+          <h3>Cold Storage Facility</h3>
+          <p>Large-scale warehousing & cold chain development</p>
+        </div>
+      </div>
+      <div class="project-card reveal">
+        <div class="project-img project-img-5">🎨</div>
+        <div class="project-overlay">
+          <span class="project-tag">Interior</span>
+          <h3>Corporate Interior Works</h3>
+          <p>Complete interior fit-out for corporate office</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-inner">
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <div class="section-tag">Get In Touch</div>
+        <h2 class="section-title">Let's Build <span>Together</span></h2>
+        <p class="section-desc">Have a project in mind? Reach out to us for a free consultation and detailed quotation.</p>
+        <div class="contact-info-items">
+          <div class="contact-info-item">
+            <div class="contact-info-icon">📞</div>
+            <div class="contact-info-text">
+              <h4>Phone</h4>
+              <a href="tel:9958110341">+91 99581 10341</a>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="contact-info-icon">✉️</div>
+            <div class="contact-info-text">
+              <h4>Email</h4>
+              <a href="mailto:Balajiconstructionrealty@zohomail.in">Balajiconstructionrealty@zohomail.in</a>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="contact-info-icon">📍</div>
+            <div class="contact-info-text">
+              <h4>Office Address</h4>
+              <p>Ground Floor, RAMASHRAM,<br>Chirkunda, Dhanbad,<br>Jharkhand — 828202</p>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="contact-info-icon">👤</div>
+            <div class="contact-info-text">
+              <h4>Contact Person</h4>
+              <p>Ashish Singh<br>Director & Principal Consultant</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="contact-form-wrapper reveal">
+        <h3>Send Us an Enquiry</h3>
+        <form id="enquiryForm" onsubmit="submitForm(event)">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Your Name *</label>
+              <input type="text" placeholder="Full Name" required>
+            </div>
+            <div class="form-group">
+              <label>Phone Number *</label>
+              <input type="tel" placeholder="+91 XXXXX XXXXX" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" placeholder="your@email.com">
+          </div>
+          <div class="form-group">
+            <label>Service Required *</label>
+            <select required>
+              <option value="">Select a Service</option>
+              <option>Real Estate Activities</option>
+              <option>Architectural & Engineering Works</option>
+              <option>Interior & Exterior Works</option>
+              <option>Civil Engineering Activities</option>
+              <option>Site Demolition & Preparation</option>
+              <option>Building Construction & Maintenance</option>
+              <option>Road & Railways Construction</option>
+              <option>Building Materials & Equipment Trading</option>
+              <option>Cold Storage / Warehousing Development</option>
+              <option>Other / Multiple Services</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Project Details</label>
+            <textarea placeholder="Briefly describe your project, location, timeline, and budget..."></textarea>
+          </div>
+          <button type="submit" class="btn-submit">Send Enquiry →</button>
+          <div class="form-success" id="formSuccess">
+            ✅ Thank you! We'll get back to you within 24 hours.
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="nav-logo" style="width:44px;height:44px;font-size:22px;">B</div>
+        <p style="margin-top:14px;">Balaji Realty Construction — your trusted partner for comprehensive construction, real estate, and infrastructure solutions across India.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#services">Our Services</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Real Estate</a></li>
+          <li><a href="#services">Civil Engineering</a></li>
+          <li><a href="#services">Architecture</a></li>
+          <li><a href="#services">Cold Storage</a></li>
+          <li><a href="#services">Road Construction</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:9958110341">+91 99581 10341</a></li>
+          <li><a href="mailto:Balajiconstructionrealty@zohomail.in">Email Us</a></li>
+          <li><a href="#contact">Dhanbad, Jharkhand</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Balaji Realty Construction. All rights reserved.</p>
+      <p>Made with <span>♥</span> in India 🇮🇳</p>
+    </div>
+  </div>
+</footer>
+<div class="tricolor-bar"></div>
+
+<script>
+// Scroll reveal
+const reveals = document.querySelectorAll('.reveal');
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach((entry, i) => {
+    if (entry.isIntersecting) {
+      setTimeout(() => entry.target.classList.add('visible'), i * 80);
+      observer.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.1 });
+reveals.forEach(el => observer.observe(el));
+
+// Form submit
+function submitForm(e) {
+  e.preventDefault();
+  document.getElementById('enquiryForm').style.display = 'none';
+  document.getElementById('formSuccess').style.display = 'block';
+}
+
+// Mobile menu
+function toggleMenu() {
+  const links = document.querySelector('.nav-links');
+  if (links.style.display === 'flex') {
+    links.style.display = 'none';
+  } else {
+    links.style.cssText = 'display:flex;flex-direction:column;position:fixed;top:72px;left:0;right:0;background:white;padding:20px 5%;gap:20px;box-shadow:0 8px 24px rgba(0,0,0,0.1);z-index:999;';
+  }
+}
+
+// Navbar scroll effect
+window.addEventListener('scroll', () => {
+  const nav = document.querySelector('nav');
+  if (window.scrollY > 50) {
+    nav.style.boxShadow = '0 4px 30px rgba(0,0,0,0.12)';
+  } else {
+    nav.style.boxShadow = '0 2px 24px rgba(0,0,0,0.06)';
+  }
+});
+</script>
+</body>
+</html>
